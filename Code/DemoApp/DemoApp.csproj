@@ -2,8 +2,8 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-	<TargetFramework>net472</TargetFramework>
-        <!-- <TargetFramework>net5.0-windows</TargetFramework> -->
+	<!-- <TargetFramework>net472</TargetFramework> -->
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
     <PlatformTarget>AnyCPU</PlatformTarget>
   </PropertyGroup>
@@ -36,7 +36,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="System.Net.Http" />
     <Reference Include="ThirdPartyLibrary">
       <HintPath>..\ExternalLibraries\ThirdPartyLibrary.dll</HintPath>
     </Reference>
